@@ -1,6 +1,6 @@
 {
   "provider": "OilPriceAPI",
-  "updated_at": "2026-11-28T07:43:02.010Z",
+  "updated_at": "2026-11-28T19:58:11.590Z",
   "prices": {
     "gold": {
       "code": "GOLD_USD",
@@ -9,7 +9,7 @@
       "currency": "USD",
       "unit": "troy_ounce",
       "source": "market_reporting",
-      "source_as_of": "2026-11-28T07:28:55.203Z",
+      "source_as_of": "2026-11-28T19:28:44.283Z",
       "stale": false,
       "data_status": "current",
       "synthetic": false
@@ -21,7 +21,7 @@
       "currency": "USD",
       "unit": "lb",
       "source": "market_reporting",
-      "source_as_of": "2026-11-27T23:03:18.968Z",
+      "source_as_of": "2026-11-28T15:03:20.793Z",
       "stale": false,
       "data_status": "current",
       "synthetic": false
@@ -33,7 +33,7 @@
       "currency": "USD",
       "unit": "metric_ton",
       "source": "market_reporting",
-      "source_as_of": "2026-11-27T23:03:58.089Z",
+      "source_as_of": "2026-11-28T15:03:58.014Z",
       "stale": false,
       "data_status": "current",
       "synthetic": false
