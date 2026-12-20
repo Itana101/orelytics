@@ -1,6 +1,6 @@
 {
   "provider": "OilPriceAPI",
-  "updated_at": "2026-12-20T17:17:31.890Z",
+  "updated_at": "2026-12-20T21:33:03.695Z",
   "prices": {
     "gold": {
       "code": "GOLD_USD",
