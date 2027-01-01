@@ -1,6 +1,6 @@
 {
   "provider": "OilPriceAPI",
-  "updated_at": "2026-12-31T23:32:11.774Z",
+  "updated_at": "2027-01-01T06:47:06.745Z",
   "prices": {
     "gold": {
       "code": "GOLD_USD",
@@ -28,12 +28,12 @@
     },
     "iron_ore": {
       "code": "IRON_ORE_USD",
-      "price": 88.11,
-      "formatted": "$88.11",
+      "price": 83.4,
+      "formatted": "$83.40",
       "currency": "USD",
       "unit": "metric_ton",
       "source": "market_reporting",
-      "source_as_of": "2026-12-31T21:03:35.726Z",
+      "source_as_of": "2027-01-01T06:03:37.563Z",
       "stale": false,
       "data_status": "current",
       "synthetic": false
